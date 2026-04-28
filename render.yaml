@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: datalens
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: PORT
+        value: "8085"
